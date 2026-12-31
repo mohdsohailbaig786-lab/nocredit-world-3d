@@ -1,0 +1,12 @@
+5 Action Chiptunes (5 looping music tracks, WAV, in the zip)
+Composer named in the file name and in the zip's INFO.txt: Juhani Junkala
+Uploader shown on the OpenGameArt page: SubspaceAudio
+
+License seen on the item page (https://opengameart.org/content/5-chiptunes-action): CC0
+Page tag also reads: "Truly Truly Public Domain"
+
+License text found inside the zip (INFO.txt, written by the composer):
+"These music tracks have been released under CC0 creative commons license. You can do anything you want with these tunes."
+
+CC0 1.0 full text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Checked on 2026-12-31.

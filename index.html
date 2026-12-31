@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="icon" href="data:,">
+  <title>NoCredit World 3D</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": {
+    "three": "./vendor/three/build/three.module.js",
+    "three/addons/": "./vendor/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="loading">
+  <h1>NoCredit World 3D</h1>
+  <p id="loadText">Loading the hub plaza...</p>
+  <div class="bar"><div id="loadBar"></div></div>
+  <p class="small" id="loadNum"></p>
+  <button id="startBtn" class="big" hidden>Tap to start</button>
+</div>
+
+<div id="hud" hidden>
+  <div id="districtName"></div>
+  <canvas id="minimap" width="200" height="200"></canvas>
+  <div id="fpsBox"></div>
+  <div id="topBtns">
+    <button id="btnMusic" title="Music on/off">Music</button>
+    <button id="btnRain" title="Rain on/off">Rain</button>
+    <button id="btnTime" title="Day or night">Day</button>
+    <button id="btnQuality" title="Quality">Quality</button>
+    <button id="btnHelp" title="Controls">?</button>
+    <button id="btnCredits" title="Credits">Credits</button>
+  </div>
+  <div id="volBox"><label>Volume <input id="vol" type="range" min="0" max="1" step="0.05" value="0.5"></label></div>
+  <div id="prompt"></div>
+  <div id="toast"></div>
+  <div id="touch" hidden>
+    <div id="joy"><div id="knob"></div></div>
+    <button id="tJump" class="tbtn">Jump</button>
+    <button id="tAct" class="tbtn">Enter / Exit</button>
+    <button id="tSprint" class="tbtn">Run</button>
+  </div>
+</div>
+
+<div id="help" class="panel" hidden>
+  <h2>Controls</h2>
+  <p><b>Walk:</b> W A S D or arrow keys. Mouse drag or pointer to turn camera. Wheel to zoom.</p>
+  <p><b>Run:</b> hold Shift. <b>Jump:</b> Space.</p>
+  <p><b>Enter or leave a car:</b> E when you are close to it. In car: W/S to drive, A/D to steer, Space for handbrake.</p>
+  <p><b>Touch:</b> left stick to walk or drive, right side to turn camera, buttons at bottom right.</p>
+  <p><b>Music:</b> button at top. Rain and day/night buttons at top.</p>
+  <p class="small">Roman Urdu: W A S D se chalen, mouse se camera ghumayen, E se gaadi mein baithen ya utrein.</p>
+  <button class="close">Close</button>
+</div>
+
+<div id="credits" class="panel" hidden>
+  <h2>Credits</h2>
+  <p id="creditStats"></p>
+  <div id="creditList"></div>
+  <p class="small">All assets are CC0 (public domain) or public domain museum scans. Code libraries: three.js (MIT).</p>
+  <button class="close">Close</button>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

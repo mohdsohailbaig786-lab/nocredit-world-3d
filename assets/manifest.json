@@ -1,0 +1,2005 @@
+{
+ "files": [
+  {
+   "file": "assets/models/racing/barrierRed.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2388
+  },
+  {
+   "file": "assets/models/racing/barrierRed.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2736
+  },
+  {
+   "file": "assets/models/racing/barrierWall.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4836
+  },
+  {
+   "file": "assets/models/racing/barrierWall.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3474
+  },
+  {
+   "file": "assets/models/racing/barrierWhite.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2388
+  },
+  {
+   "file": "assets/models/racing/barrierWhite.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2745
+  },
+  {
+   "file": "assets/models/racing/billboard.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 9240
+  },
+  {
+   "file": "assets/models/racing/billboard.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5216
+  },
+  {
+   "file": "assets/models/racing/billboardLow.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 9240
+  },
+  {
+   "file": "assets/models/racing/billboardLow.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5244
+  },
+  {
+   "file": "assets/models/racing/billboardLower.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6552
+  },
+  {
+   "file": "assets/models/racing/billboardLower.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5796
+  },
+  {
+   "file": "assets/models/racing/checkers.png",
+   "pack": "Kenney Racing Kit",
+   "bytes": 766
+  },
+  {
+   "file": "assets/models/racing/fenceCurved.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 24480
+  },
+  {
+   "file": "assets/models/racing/fenceCurved.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3727
+  },
+  {
+   "file": "assets/models/racing/fenceStraight.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3180
+  },
+  {
+   "file": "assets/models/racing/fenceStraight.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3662
+  },
+  {
+   "file": "assets/models/racing/flagCheckers.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4980
+  },
+  {
+   "file": "assets/models/racing/flagCheckers.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4376
+  },
+  {
+   "file": "assets/models/racing/flagCheckersSmall.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4980
+  },
+  {
+   "file": "assets/models/racing/flagCheckersSmall.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4397
+  },
+  {
+   "file": "assets/models/racing/flagGreen.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4788
+  },
+  {
+   "file": "assets/models/racing/flagGreen.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4142
+  },
+  {
+   "file": "assets/models/racing/flagRed.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4788
+  },
+  {
+   "file": "assets/models/racing/flagRed.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4131
+  },
+  {
+   "file": "assets/models/racing/flagTankco.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4980
+  },
+  {
+   "file": "assets/models/racing/flagTankco.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5071
+  },
+  {
+   "file": "assets/models/racing/grandStand.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 12096
+  },
+  {
+   "file": "assets/models/racing/grandStand.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4821
+  },
+  {
+   "file": "assets/models/racing/grandStandCovered.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 15192
+  },
+  {
+   "file": "assets/models/racing/grandStandCovered.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5626
+  },
+  {
+   "file": "assets/models/racing/grass.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 198
+  },
+  {
+   "file": "assets/models/racing/grass.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2629
+  },
+  {
+   "file": "assets/models/racing/lightColored.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 19014
+  },
+  {
+   "file": "assets/models/racing/lightColored.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6439
+  },
+  {
+   "file": "assets/models/racing/lightRed.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 20808
+  },
+  {
+   "file": "assets/models/racing/lightRed.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5672
+  },
+  {
+   "file": "assets/models/racing/lightRedDouble.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 35400
+  },
+  {
+   "file": "assets/models/racing/lightRedDouble.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5708
+  },
+  {
+   "file": "assets/models/racing/net.png",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3187
+  },
+  {
+   "file": "assets/models/racing/overhead.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 10128
+  },
+  {
+   "file": "assets/models/racing/overhead.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2791
+  },
+  {
+   "file": "assets/models/racing/overheadLights.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 38616
+  },
+  {
+   "file": "assets/models/racing/overheadLights.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4315
+  },
+  {
+   "file": "assets/models/racing/overheadRound.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 8892
+  },
+  {
+   "file": "assets/models/racing/overheadRound.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3590
+  },
+  {
+   "file": "assets/models/racing/overheadRoundColored.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 7992
+  },
+  {
+   "file": "assets/models/racing/overheadRoundColored.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4371
+  },
+  {
+   "file": "assets/models/racing/pitsGarage.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 7680
+  },
+  {
+   "file": "assets/models/racing/pitsGarage.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5049
+  },
+  {
+   "file": "assets/models/racing/pitsGarageCorner.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 8295
+  },
+  {
+   "file": "assets/models/racing/pitsGarageCorner.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5590
+  },
+  {
+   "file": "assets/models/racing/pitsOffice.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6888
+  },
+  {
+   "file": "assets/models/racing/pitsOffice.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4842
+  },
+  {
+   "file": "assets/models/racing/pitsOfficeCorner.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 9690
+  },
+  {
+   "file": "assets/models/racing/pitsOfficeCorner.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4262
+  },
+  {
+   "file": "assets/models/racing/pylon.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 8388
+  },
+  {
+   "file": "assets/models/racing/pylon.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2853
+  },
+  {
+   "file": "assets/models/racing/radarEquipment.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 24120
+  },
+  {
+   "file": "assets/models/racing/radarEquipment.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3590
+  },
+  {
+   "file": "assets/models/racing/rail.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5772
+  },
+  {
+   "file": "assets/models/racing/rail.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2839
+  },
+  {
+   "file": "assets/models/racing/ramp.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6330
+  },
+  {
+   "file": "assets/models/racing/ramp.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3456
+  },
+  {
+   "file": "assets/models/racing/roadBump.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 7770
+  },
+  {
+   "file": "assets/models/racing/roadBump.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4243
+  },
+  {
+   "file": "assets/models/racing/roadCornerLarge.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 16320
+  },
+  {
+   "file": "assets/models/racing/roadCornerLarge.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4337
+  },
+  {
+   "file": "assets/models/racing/roadCornerLargeBorder.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6468
+  },
+  {
+   "file": "assets/models/racing/roadCornerLargeBorder.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3483
+  },
+  {
+   "file": "assets/models/racing/roadCornerLargeBorderInner.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6468
+  },
+  {
+   "file": "assets/models/racing/roadCornerLargeBorderInner.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3456
+  },
+  {
+   "file": "assets/models/racing/roadCornerLarger.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 16320
+  },
+  {
+   "file": "assets/models/racing/roadCornerLarger.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4344
+  },
+  {
+   "file": "assets/models/racing/roadCornerLargerBorder.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6621
+  },
+  {
+   "file": "assets/models/racing/roadCornerLargerBorder.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3470
+  },
+  {
+   "file": "assets/models/racing/roadCornerLargerBorderInner.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6468
+  },
+  {
+   "file": "assets/models/racing/roadCornerLargerBorderInner.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3459
+  },
+  {
+   "file": "assets/models/racing/roadCornerSmall.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 15672
+  },
+  {
+   "file": "assets/models/racing/roadCornerSmall.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4338
+  },
+  {
+   "file": "assets/models/racing/roadCornerSmallBorder.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6468
+  },
+  {
+   "file": "assets/models/racing/roadCornerSmallBorder.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3484
+  },
+  {
+   "file": "assets/models/racing/roadCornerSmallSquare.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 21996
+  },
+  {
+   "file": "assets/models/racing/roadCornerSmallSquare.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4115
+  },
+  {
+   "file": "assets/models/racing/roadCurved.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 32496
+  },
+  {
+   "file": "assets/models/racing/roadCurved.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4308
+  },
+  {
+   "file": "assets/models/racing/roadEnd.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 9351
+  },
+  {
+   "file": "assets/models/racing/roadEnd.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4197
+  },
+  {
+   "file": "assets/models/racing/roadHalfCircle.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 16608
+  },
+  {
+   "file": "assets/models/racing/roadHalfCircle.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4284
+  },
+  {
+   "file": "assets/models/racing/roadHalfCircleBorder.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6468
+  },
+  {
+   "file": "assets/models/racing/roadHalfCircleBorder.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3537
+  },
+  {
+   "file": "assets/models/racing/roadPitEntry.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3174
+  },
+  {
+   "file": "assets/models/racing/roadPitEntry.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4252
+  },
+  {
+   "file": "assets/models/racing/roadPitGarage.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4782
+  },
+  {
+   "file": "assets/models/racing/roadPitGarage.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4199
+  },
+  {
+   "file": "assets/models/racing/roadPitStraight.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 1584
+  },
+  {
+   "file": "assets/models/racing/roadPitStraight.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4195
+  },
+  {
+   "file": "assets/models/racing/roadPitStraightLong.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 1584
+  },
+  {
+   "file": "assets/models/racing/roadPitStraightLong.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4209
+  },
+  {
+   "file": "assets/models/racing/roadRamp.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 1782
+  },
+  {
+   "file": "assets/models/racing/roadRamp.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4201
+  },
+  {
+   "file": "assets/models/racing/roadRampLong.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 1782
+  },
+  {
+   "file": "assets/models/racing/roadRampLong.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4215
+  },
+  {
+   "file": "assets/models/racing/roadRampLongCurved.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 33942
+  },
+  {
+   "file": "assets/models/racing/roadRampLongCurved.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4268
+  },
+  {
+   "file": "assets/models/racing/roadRampLongCurvedWall.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 36855
+  },
+  {
+   "file": "assets/models/racing/roadRampLongCurvedWall.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4276
+  },
+  {
+   "file": "assets/models/racing/roadRampLongWall.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2682
+  },
+  {
+   "file": "assets/models/racing/roadRampLongWall.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4227
+  },
+  {
+   "file": "assets/models/racing/roadRampWall.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2682
+  },
+  {
+   "file": "assets/models/racing/roadRampWall.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4211
+  },
+  {
+   "file": "assets/models/racing/roadSplit.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3327
+  },
+  {
+   "file": "assets/models/racing/roadSplit.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4300
+  },
+  {
+   "file": "assets/models/racing/roadStart.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 14916
+  },
+  {
+   "file": "assets/models/racing/roadStart.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4236
+  },
+  {
+   "file": "assets/models/racing/roadStartPositions.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3510
+  },
+  {
+   "file": "assets/models/racing/roadStartPositions.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4225
+  },
+  {
+   "file": "assets/models/racing/roadStraight.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 1782
+  },
+  {
+   "file": "assets/models/racing/roadStraight.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4187
+  },
+  {
+   "file": "assets/models/racing/roadStraightArrow.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 2268
+  },
+  {
+   "file": "assets/models/racing/roadStraightArrow.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4209
+  },
+  {
+   "file": "assets/models/racing/roadStraightBridge.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3684
+  },
+  {
+   "file": "assets/models/racing/roadStraightBridge.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4826
+  },
+  {
+   "file": "assets/models/racing/roadStraightBridgeMid.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3792
+  },
+  {
+   "file": "assets/models/racing/roadStraightBridgeMid.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4249
+  },
+  {
+   "file": "assets/models/racing/roadStraightBridgeStart.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4788
+  },
+  {
+   "file": "assets/models/racing/roadStraightBridgeStart.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4251
+  },
+  {
+   "file": "assets/models/racing/roadStraightLong.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 1782
+  },
+  {
+   "file": "assets/models/racing/roadStraightLong.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4209
+  },
+  {
+   "file": "assets/models/racing/roadStraightSkew.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 1782
+  },
+  {
+   "file": "assets/models/racing/roadStraightSkew.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 4324
+  },
+  {
+   "file": "assets/models/racing/tankcoBanner.png",
+   "pack": "Kenney Racing Kit",
+   "bytes": 5508
+  },
+  {
+   "file": "assets/models/racing/tent.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6402
+  },
+  {
+   "file": "assets/models/racing/tent.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3435
+  },
+  {
+   "file": "assets/models/racing/tentClosed.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 8490
+  },
+  {
+   "file": "assets/models/racing/tentClosed.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3466
+  },
+  {
+   "file": "assets/models/racing/tentClosedLong.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 8490
+  },
+  {
+   "file": "assets/models/racing/tentClosedLong.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3482
+  },
+  {
+   "file": "assets/models/racing/tentLong.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6402
+  },
+  {
+   "file": "assets/models/racing/tentLong.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3451
+  },
+  {
+   "file": "assets/models/racing/treeLarge.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6552
+  },
+  {
+   "file": "assets/models/racing/treeLarge.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3591
+  },
+  {
+   "file": "assets/models/racing/treeSmall.bin",
+   "pack": "Kenney Racing Kit",
+   "bytes": 6552
+  },
+  {
+   "file": "assets/models/racing/treeSmall.gltf",
+   "pack": "Kenney Racing Kit",
+   "bytes": 3589
+  },
+  {
+   "file": "assets/models/cars/race.glb",
+   "pack": "Kenney Car Kit",
+   "bytes": 167272
+  },
+  {
+   "file": "assets/models/cars/Textures/colormap.png",
+   "pack": "Kenney Car Kit",
+   "bytes": 12371
+  },
+  {
+   "file": "assets/models/cars/sedan.glb",
+   "pack": "Kenney Car Kit",
+   "bytes": 172216
+  },
+  {
+   "file": "assets/models/cars/Textures/colormap.png",
+   "pack": "Kenney Car Kit",
+   "bytes": 12371
+  },
+  {
+   "file": "assets/models/cars/taxi.glb",
+   "pack": "Kenney Car Kit",
+   "bytes": 175608
+  },
+  {
+   "file": "assets/models/cars/Textures/colormap.png",
+   "pack": "Kenney Car Kit",
+   "bytes": 12371
+  },
+  {
+   "file": "assets/models/cars/suv.glb",
+   "pack": "Kenney Car Kit",
+   "bytes": 207572
+  },
+  {
+   "file": "assets/models/cars/Textures/colormap.png",
+   "pack": "Kenney Car Kit",
+   "bytes": 12371
+  },
+  {
+   "file": "assets/models/cars/police.glb",
+   "pack": "Kenney Car Kit",
+   "bytes": 195336
+  },
+  {
+   "file": "assets/models/cars/Textures/colormap.png",
+   "pack": "Kenney Car Kit",
+   "bytes": 12371
+  },
+  {
+   "file": "assets/models/cars/hatchback-sports.glb",
+   "pack": "Kenney Car Kit",
+   "bytes": 197804
+  },
+  {
+   "file": "assets/models/cars/Textures/colormap.png",
+   "pack": "Kenney Car Kit",
+   "bytes": 12371
+  },
+  {
+   "file": "assets/models/cars/firetruck.glb",
+   "pack": "Kenney Car Kit",
+   "bytes": 232448
+  },
+  {
+   "file": "assets/models/cars/Textures/colormap.png",
+   "pack": "Kenney Car Kit",
+   "bytes": 12371
+  },
+  {
+   "file": "assets/models/cars/van.glb",
+   "pack": "Kenney Car Kit",
+   "bytes": 175664
+  },
+  {
+   "file": "assets/models/cars/Textures/colormap.png",
+   "pack": "Kenney Car Kit",
+   "bytes": 12371
+  },
+  {
+   "file": "assets/models/cars/kart-oobi.glb",
+   "pack": "Kenney Car Kit",
+   "bytes": 251516
+  },
+  {
+   "file": "assets/models/cars/Textures/colormap.png",
+   "pack": "Kenney Car Kit",
+   "bytes": 12371
+  },
+  {
+   "file": "assets/models/city/building-type-a.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 98604
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-b.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 146720
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-c.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 99592
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-d.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 147368
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-e.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 145512
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-f.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 138536
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-g.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 93596
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-h.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 65364
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-k.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 89152
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-m.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 96996
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-o.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 114424
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/building-type-q.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 98632
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/tree-large.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 5812
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/tree-small.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 5812
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/fence-1x3.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 21032
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/fence-low.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 18552
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/path-stones-long.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 6664
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/path-long.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 2940
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/planter.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 20368
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/city/driveway-long.glb",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 2952
+  },
+  {
+   "file": "assets/models/city/Textures/colormap.png",
+   "pack": "Kenney City Kit Suburban",
+   "bytes": 11784
+  },
+  {
+   "file": "assets/models/chars/character-male-a.glb",
+   "pack": "Kenney Mini Characters 2",
+   "bytes": 245232
+  },
+  {
+   "file": "assets/models/chars/Textures/colormap.png",
+   "pack": "Kenney Mini Characters 2",
+   "bytes": 10852
+  },
+  {
+   "file": "assets/models/chars/character-female-a.glb",
+   "pack": "Kenney Mini Characters 2",
+   "bytes": 269200
+  },
+  {
+   "file": "assets/models/chars/Textures/colormap.png",
+   "pack": "Kenney Mini Characters 2",
+   "bytes": 10852
+  },
+  {
+   "file": "assets/models/chars/character-robot.glb",
+   "pack": "Kenney Mini Characters 2",
+   "bytes": 264540
+  },
+  {
+   "file": "assets/models/chars/Textures/colormap.png",
+   "pack": "Kenney Mini Characters 2",
+   "bytes": 10852
+  },
+  {
+   "file": "assets/models/chars/character-alien.glb",
+   "pack": "Kenney Mini Characters 2",
+   "bytes": 273272
+  },
+  {
+   "file": "assets/models/chars/Textures/colormap.png",
+   "pack": "Kenney Mini Characters 2",
+   "bytes": 10852
+  },
+  {
+   "file": "assets/models/kaykit/Rogue.glb",
+   "pack": "KayKit Adventurers",
+   "bytes": 3616284
+  },
+  {
+   "file": "assets/models/mint/single-cab-pickup-truck.glb",
+   "pack": "Mint Models",
+   "bytes": 1763852
+  },
+  {
+   "file": "assets/models/mint/red-mountain-bike.glb",
+   "pack": "Mint Models",
+   "bytes": 1931684
+  },
+  {
+   "file": "assets/models/mint/low-poly-auto-rickshaw.glb",
+   "pack": "Mint Models",
+   "bytes": 1484284
+  },
+  {
+   "file": "assets/models/nature/tree_oak.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 14644
+  },
+  {
+   "file": "assets/models/nature/tree_pineTallA.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 7200
+  },
+  {
+   "file": "assets/models/nature/tree_pineDefaultB.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 18180
+  },
+  {
+   "file": "assets/models/nature/tree_fat.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 5576
+  },
+  {
+   "file": "assets/models/nature/tree_tall.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 7000
+  },
+  {
+   "file": "assets/models/nature/tree_small.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 6500
+  },
+  {
+   "file": "assets/models/nature/rock_largeA.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 7552
+  },
+  {
+   "file": "assets/models/nature/rock_tallA.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 12072
+  },
+  {
+   "file": "assets/models/nature/stone_largeA.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 7124
+  },
+  {
+   "file": "assets/models/nature/grass_large.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 18504
+  },
+  {
+   "file": "assets/models/nature/plant_bushLarge.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 6436
+  },
+  {
+   "file": "assets/models/nature/mushroom_red.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 6364
+  },
+  {
+   "file": "assets/models/nature/flower_redA.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 7104
+  },
+  {
+   "file": "assets/models/nature/flower_yellowA.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 7120
+  },
+  {
+   "file": "assets/models/nature/log_large.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 7924
+  },
+  {
+   "file": "assets/models/nature/stump_old.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 9564
+  },
+  {
+   "file": "assets/models/nature/campfire_logs.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 9284
+  },
+  {
+   "file": "assets/models/nature/path_stone.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 12392
+  },
+  {
+   "file": "assets/models/nature/fence_simple.glb",
+   "pack": "Kenney Nature Kit 2.1",
+   "bytes": 5712
+  },
+  {
+   "file": "assets/models/vuena/ap_coffee_table.glb",
+   "pack": "Vuena Apartment Props",
+   "bytes": 522776
+  },
+  {
+   "file": "assets/models/vuena/ap_floor_lamp.glb",
+   "pack": "Vuena Apartment Props",
+   "bytes": 34476
+  },
+  {
+   "file": "assets/models/vuena/ap_plant_cactus.glb",
+   "pack": "Vuena Apartment Props",
+   "bytes": 60552
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_01/fancy_picture_frame_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 5059
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_01/textures/fancy_picture_frame_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 216212
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_01/textures/fancy_picture_frame_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 150435
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_01/textures/fancy_picture_frame_01_rough_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 119837
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_01/textures/fancy_picture_frame_01_canvas_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 52182
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_01/textures/fancy_picture_frame_01_canvas_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 100534
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_01/textures/fancy_picture_frame_01_canvas_rough_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 71299
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_01/fancy_picture_frame_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 25948
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_02/fancy_picture_frame_02_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 5085
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_02/textures/fancy_picture_frame_02_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 229904
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_02/textures/fancy_picture_frame_02_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 216324
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_02/textures/fancy_picture_frame_02_rough_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 165509
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_02/textures/fancy_picture_frame_02_canvas_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 51705
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_02/textures/fancy_picture_frame_02_canvas_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 136007
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_02/textures/fancy_picture_frame_02_canvas_rough_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 97678
+  },
+  {
+   "file": "assets/models/ph/fancy_picture_frame_02/fancy_picture_frame_02.bin",
+   "pack": "Poly Haven",
+   "bytes": 825908
+  },
+  {
+   "file": "assets/models/ph/sofa_02/sofa_02_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 4183
+  },
+  {
+   "file": "assets/models/ph/sofa_02/textures/sofa_02_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 139858
+  },
+  {
+   "file": "assets/models/ph/sofa_02/textures/sofa_02_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 86514
+  },
+  {
+   "file": "assets/models/ph/sofa_02/textures/sofa_02_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 121752
+  },
+  {
+   "file": "assets/models/ph/sofa_02/sofa_02.bin",
+   "pack": "Poly Haven",
+   "bytes": 74864
+  },
+  {
+   "file": "assets/models/ph/ArmChair_01/ArmChair_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 2643
+  },
+  {
+   "file": "assets/models/ph/ArmChair_01/textures/Armchair_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 289916
+  },
+  {
+   "file": "assets/models/ph/ArmChair_01/textures/Armchair_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 184246
+  },
+  {
+   "file": "assets/models/ph/ArmChair_01/textures/Armchair_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 138327
+  },
+  {
+   "file": "assets/models/ph/ArmChair_01/ArmChair_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 154012
+  },
+  {
+   "file": "assets/models/ph/WoodenTable_01/WoodenTable_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 2688
+  },
+  {
+   "file": "assets/models/ph/WoodenTable_01/textures/WoodenTable_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 151350
+  },
+  {
+   "file": "assets/models/ph/WoodenTable_01/textures/WoodenTable_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 160147
+  },
+  {
+   "file": "assets/models/ph/WoodenTable_01/textures/WoodenTable_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 198099
+  },
+  {
+   "file": "assets/models/ph/WoodenTable_01/WoodenTable_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 42064
+  },
+  {
+   "file": "assets/models/ph/round_wooden_table_01/round_wooden_table_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 4089
+  },
+  {
+   "file": "assets/models/ph/round_wooden_table_01/textures/round_wooden_table_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 50832
+  },
+  {
+   "file": "assets/models/ph/round_wooden_table_01/textures/round_wooden_table_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 117911
+  },
+  {
+   "file": "assets/models/ph/round_wooden_table_01/textures/round_wooden_table_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 134854
+  },
+  {
+   "file": "assets/models/ph/round_wooden_table_01/round_wooden_table_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 242688
+  },
+  {
+   "file": "assets/models/ph/Chandelier_01/Chandelier_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 4438
+  },
+  {
+   "file": "assets/models/ph/Chandelier_01/textures/Chandelier_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 171686
+  },
+  {
+   "file": "assets/models/ph/Chandelier_01/textures/Chandelier_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 86766
+  },
+  {
+   "file": "assets/models/ph/Chandelier_01/textures/Chandelier_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 151301
+  },
+  {
+   "file": "assets/models/ph/Chandelier_01/Chandelier_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 892104
+  },
+  {
+   "file": "assets/models/ph/Television_01/Television_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 2933
+  },
+  {
+   "file": "assets/models/ph/Television_01/textures/Television_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 144808
+  },
+  {
+   "file": "assets/models/ph/Television_01/textures/Television_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 102231
+  },
+  {
+   "file": "assets/models/ph/Television_01/textures/Television_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 190774
+  },
+  {
+   "file": "assets/models/ph/Television_01/Television_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 90548
+  },
+  {
+   "file": "assets/models/ph/potted_plant_02/potted_plant_02_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 6653
+  },
+  {
+   "file": "assets/models/ph/potted_plant_02/textures/potted_plant_02_pot_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 108343
+  },
+  {
+   "file": "assets/models/ph/potted_plant_02/textures/potted_plant_02_pot_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 155244
+  },
+  {
+   "file": "assets/models/ph/potted_plant_02/textures/potted_plant_02_pot_rough_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 114886
+  },
+  {
+   "file": "assets/models/ph/potted_plant_02/textures/potted_plant_02_leaves_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 127232
+  },
+  {
+   "file": "assets/models/ph/potted_plant_02/textures/potted_plant_02_leaves_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 167700
+  },
+  {
+   "file": "assets/models/ph/potted_plant_02/textures/potted_plant_02_leaves_rough_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 102396
+  },
+  {
+   "file": "assets/models/ph/potted_plant_02/potted_plant_02.bin",
+   "pack": "Poly Haven",
+   "bytes": 1852244
+  },
+  {
+   "file": "assets/models/ph/fern_02/fern_02_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 6899
+  },
+  {
+   "file": "assets/models/ph/fern_02/textures/fern_02_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 367222
+  },
+  {
+   "file": "assets/models/ph/fern_02/textures/fern_02_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 315705
+  },
+  {
+   "file": "assets/models/ph/fern_02/textures/fern_02_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 280359
+  },
+  {
+   "file": "assets/models/ph/fern_02/fern_02.bin",
+   "pack": "Poly Haven",
+   "bytes": 176176
+  },
+  {
+   "file": "assets/models/ph/grass_medium_01/grass_medium_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 27110
+  },
+  {
+   "file": "assets/models/ph/grass_medium_01/textures/grass_medium_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 956166
+  },
+  {
+   "file": "assets/models/ph/grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 395673
+  },
+  {
+   "file": "assets/models/ph/grass_medium_01/textures/grass_medium_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 679518
+  },
+  {
+   "file": "assets/models/ph/grass_medium_01/grass_medium_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 1006632
+  },
+  {
+   "file": "assets/models/ph/dead_tree_trunk_02/dead_tree_trunk_02_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 2849
+  },
+  {
+   "file": "assets/models/ph/dead_tree_trunk_02/textures/dead_tree_trunk_02_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 1192056
+  },
+  {
+   "file": "assets/models/ph/dead_tree_trunk_02/textures/dead_tree_trunk_02_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 932059
+  },
+  {
+   "file": "assets/models/ph/dead_tree_trunk_02/textures/dead_tree_trunk_02_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 805609
+  },
+  {
+   "file": "assets/models/ph/dead_tree_trunk_02/dead_tree_trunk_02.bin",
+   "pack": "Poly Haven",
+   "bytes": 1974352
+  },
+  {
+   "file": "assets/models/ph/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 9987
+  },
+  {
+   "file": "assets/models/ph/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 209975
+  },
+  {
+   "file": "assets/models/ph/rock_moss_set_01/textures/rock_moss_set_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 168099
+  },
+  {
+   "file": "assets/models/ph/rock_moss_set_01/textures/rock_moss_set_01_rough_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 82624
+  },
+  {
+   "file": "assets/models/ph/rock_moss_set_01/rock_moss_set_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 1466380
+  },
+  {
+   "file": "assets/models/ph/shrub_sorrel_01/shrub_sorrel_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 17428
+  },
+  {
+   "file": "assets/models/ph/shrub_sorrel_01/textures/shrub_sorrel_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 470891
+  },
+  {
+   "file": "assets/models/ph/shrub_sorrel_01/textures/shrub_sorrel_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 385129
+  },
+  {
+   "file": "assets/models/ph/shrub_sorrel_01/textures/shrub_sorrel_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 201949
+  },
+  {
+   "file": "assets/models/ph/shrub_sorrel_01/shrub_sorrel_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 110936
+  },
+  {
+   "file": "assets/models/ph/street_lamp_01/street_lamp_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 6419
+  },
+  {
+   "file": "assets/models/ph/street_lamp_01/textures/street_lamp_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 438623
+  },
+  {
+   "file": "assets/models/ph/street_lamp_01/textures/street_lamp_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 307889
+  },
+  {
+   "file": "assets/models/ph/street_lamp_01/textures/street_lamp_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 664324
+  },
+  {
+   "file": "assets/models/ph/street_lamp_01/textures/street_lamp_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 307889
+  },
+  {
+   "file": "assets/models/ph/street_lamp_01/street_lamp_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 748908
+  },
+  {
+   "file": "assets/models/ph/modern_ceiling_lamp_01/modern_ceiling_lamp_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 6177
+  },
+  {
+   "file": "assets/models/ph/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 79333
+  },
+  {
+   "file": "assets/models/ph/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 79705
+  },
+  {
+   "file": "assets/models/ph/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 124022
+  },
+  {
+   "file": "assets/models/ph/modern_ceiling_lamp_01/modern_ceiling_lamp_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 146828
+  },
+  {
+   "file": "assets/models/ph/Barrel_01/Barrel_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 2711
+  },
+  {
+   "file": "assets/models/ph/Barrel_01/textures/Barrel_01_explosive_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 185578
+  },
+  {
+   "file": "assets/models/ph/Barrel_01/textures/Barrel_01_explosive_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 179308
+  },
+  {
+   "file": "assets/models/ph/Barrel_01/textures/Barrel_01_explosive_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 243594
+  },
+  {
+   "file": "assets/models/ph/Barrel_01/Barrel_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 81756
+  },
+  {
+   "file": "assets/models/ph/Lantern_01/Lantern_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 4866
+  },
+  {
+   "file": "assets/models/ph/Lantern_01/textures/Lantern_01_brass_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 180646
+  },
+  {
+   "file": "assets/models/ph/Lantern_01/textures/Lantern_01_brass_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 140998
+  },
+  {
+   "file": "assets/models/ph/Lantern_01/textures/Lantern_01_brass_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 229054
+  },
+  {
+   "file": "assets/models/ph/Lantern_01/textures/Lantern_01_brass_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 140998
+  },
+  {
+   "file": "assets/models/ph/Lantern_01/Lantern_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 864852
+  },
+  {
+   "file": "assets/models/ph/GreenChair_01/GreenChair_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 2695
+  },
+  {
+   "file": "assets/models/ph/GreenChair_01/textures/GreenChair_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 213507
+  },
+  {
+   "file": "assets/models/ph/GreenChair_01/textures/GreenChair_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 131727
+  },
+  {
+   "file": "assets/models/ph/GreenChair_01/textures/GreenChair_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 140947
+  },
+  {
+   "file": "assets/models/ph/GreenChair_01/GreenChair_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 119168
+  },
+  {
+   "file": "assets/models/ph/boulder_01/boulder_01_1k.gltf",
+   "pack": "Poly Haven",
+   "bytes": 2773
+  },
+  {
+   "file": "assets/models/ph/boulder_01/textures/boulder_01_nor_gl_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 1183552
+  },
+  {
+   "file": "assets/models/ph/boulder_01/textures/boulder_01_diff_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 987467
+  },
+  {
+   "file": "assets/models/ph/boulder_01/textures/boulder_01_arm_1k.jpg",
+   "pack": "Poly Haven",
+   "bytes": 659386
+  },
+  {
+   "file": "assets/models/ph/boulder_01/boulder_01.bin",
+   "pack": "Poly Haven",
+   "bytes": 2938808
+  },
+  {
+   "file": "assets/textures/ph-aerial_asphalt_01-color.jpg",
+   "pack": "Poly Haven",
+   "bytes": 635143
+  },
+  {
+   "file": "assets/textures/ph-aerial_asphalt_01-normal_gl.jpg",
+   "pack": "Poly Haven",
+   "bytes": 560227
+  },
+  {
+   "file": "assets/textures/ph-aerial_asphalt_01-roughness.jpg",
+   "pack": "Poly Haven",
+   "bytes": 312445
+  },
+  {
+   "file": "assets/textures/ph-forest_ground_04-color.jpg",
+   "pack": "Poly Haven",
+   "bytes": 1113899
+  },
+  {
+   "file": "assets/textures/ph-forest_ground_04-normal_gl.jpg",
+   "pack": "Poly Haven",
+   "bytes": 1326812
+  },
+  {
+   "file": "assets/textures/ph-forest_ground_04-roughness.jpg",
+   "pack": "Poly Haven",
+   "bytes": 627507
+  },
+  {
+   "file": "assets/textures/ph-marble_01-color.jpg",
+   "pack": "Poly Haven",
+   "bytes": 305029
+  },
+  {
+   "file": "assets/textures/ph-marble_01-normal_gl.jpg",
+   "pack": "Poly Haven",
+   "bytes": 110230
+  },
+  {
+   "file": "assets/textures/ph-marble_01-roughness.jpg",
+   "pack": "Poly Haven",
+   "bytes": 91848
+  },
+  {
+   "file": "assets/textures/ph-red_brick-color.jpg",
+   "pack": "Poly Haven",
+   "bytes": 766044
+  },
+  {
+   "file": "assets/textures/ph-red_brick-normal_gl.jpg",
+   "pack": "Poly Haven",
+   "bytes": 1052038
+  },
+  {
+   "file": "assets/textures/ph-red_brick-roughness.jpg",
+   "pack": "Poly Haven",
+   "bytes": 178614
+  },
+  {
+   "file": "assets/textures/acg-bricks030-color.jpg",
+   "pack": "ambientCG",
+   "bytes": 1127021
+  },
+  {
+   "file": "assets/textures/acg-bricks030-normal.jpg",
+   "pack": "ambientCG",
+   "bytes": 1949518
+  },
+  {
+   "file": "assets/textures/acg-bricks030-rough.jpg",
+   "pack": "ambientCG",
+   "bytes": 660759
+  },
+  {
+   "file": "assets/textures/acg-bricks030-ao.jpg",
+   "pack": "ambientCG",
+   "bytes": 898006
+  },
+  {
+   "file": "assets/hdri/day.hdr",
+   "pack": "Poly Haven",
+   "bytes": 1435119
+  },
+  {
+   "file": "assets/hdri/night.hdr",
+   "pack": "Poly Haven",
+   "bytes": 1745132
+  },
+  {
+   "file": "assets/art/van-gogh-wheat-field-cypresses.jpg",
+   "pack": "Met Open Access (CC0)",
+   "bytes": 8291194
+  },
+  {
+   "file": "assets/art/van-gogh-sunflowers.jpg",
+   "pack": "Met Open Access (CC0)",
+   "bytes": 6066623
+  },
+  {
+   "file": "assets/art/van-gogh-self-portrait-straw-hat.jpg",
+   "pack": "Met Open Access (CC0)",
+   "bytes": 3200170
+  },
+  {
+   "file": "assets/art/hokusai-south-wind-clear-sky.jpg",
+   "pack": "Cleveland Museum of Art Open Access (CC0)",
+   "bytes": 3613854
+  },
+  {
+   "file": "assets/art/hiroshige-fuji-river-in-snow.jpg",
+   "pack": "Cleveland Museum of Art Open Access (CC0)",
+   "bytes": 1390941
+  },
+  {
+   "file": "assets/art/japanese-print-fuji-from-ushibori.jpg",
+   "pack": "Cleveland Museum of Art Open Access (CC0)",
+   "bytes": 2188188
+  },
+  {
+   "file": "assets/vfx/fire/fire-a-168x62.png",
+   "pack": "OGA Pixel Flame VFX (CC0)",
+   "bytes": 56711
+  },
+  {
+   "file": "assets/vfx/fire/fire-b-294x77.png",
+   "pack": "OGA Pixel Flame VFX (CC0)",
+   "bytes": 105619
+  },
+  {
+   "file": "assets/vfx/fire/fire-c-245x67.png",
+   "pack": "OGA Pixel Flame VFX (CC0)",
+   "bytes": 80722
+  },
+  {
+   "file": "assets/vfx/fire/fire-d-144x54.png",
+   "pack": "OGA Pixel Flame VFX (CC0)",
+   "bytes": 46143
+  },
+  {
+   "file": "assets/vfx/explosion/explosion_96.png",
+   "pack": "OGA Explosion VFX (CC0)",
+   "bytes": 10080
+  },
+  {
+   "file": "assets/vfx/explosion/explosion_48.png",
+   "pack": "OGA Explosion VFX (CC0)",
+   "bytes": 2271
+  },
+  {
+   "file": "assets/vfx/caustics.png",
+   "pack": "OGA Water Caustics (CC0)",
+   "bytes": 677152
+  },
+  {
+   "file": "assets/vfx/smoke/whitePuff00.png",
+   "pack": "Kenney Smoke Particles",
+   "bytes": 121747
+  },
+  {
+   "file": "assets/vfx/smoke/whitePuff05.png",
+   "pack": "Kenney Smoke Particles",
+   "bytes": 116410
+  },
+  {
+   "file": "assets/vfx/smoke/whitePuff10.png",
+   "pack": "Kenney Smoke Particles",
+   "bytes": 123435
+  },
+  {
+   "file": "assets/vfx/smoke/whitePuff15.png",
+   "pack": "Kenney Smoke Particles",
+   "bytes": 127797
+  },
+  {
+   "file": "assets/vfx/smoke/flash03.png",
+   "pack": "Kenney Smoke Particles",
+   "bytes": 192564
+  },
+  {
+   "file": "assets/vfx/smoke/flash06.png",
+   "pack": "Kenney Smoke Particles",
+   "bytes": 204002
+  },
+  {
+   "file": "assets/audio/steps/wood01.ogg",
+   "pack": "OGA Different Steps (CC0)",
+   "bytes": 8569
+  },
+  {
+   "file": "assets/audio/steps/stone01.ogg",
+   "pack": "OGA Different Steps (CC0)",
+   "bytes": 9329
+  },
+  {
+   "file": "assets/audio/steps/mud02.ogg",
+   "pack": "OGA Different Steps (CC0)",
+   "bytes": 9925
+  },
+  {
+   "file": "assets/audio/steps/leaves01.ogg",
+   "pack": "OGA Different Steps (CC0)",
+   "bytes": 11761
+  },
+  {
+   "file": "assets/audio/steps/gravel.ogg",
+   "pack": "OGA Different Steps (CC0)",
+   "bytes": 21087
+  },
+  {
+   "file": "assets/audio/amb/birds.ogg",
+   "pack": "OGA Ambient Bird Sounds (CC0)",
+   "bytes": 544669
+  },
+  {
+   "file": "assets/audio/amb/scifi.ogg",
+   "pack": "OGA Scifi City Ambient (CC0)",
+   "bytes": 165118
+  },
+  {
+   "file": "assets/audio/amb/forest.mp3",
+   "pack": "OGA Forest Ambience (CC0)",
+   "bytes": 716670
+  },
+  {
+   "file": "assets/audio/ui/click.wav",
+   "pack": "Kenney Interface Sounds",
+   "bytes": 1102
+  },
+  {
+   "file": "assets/audio/ui/confirm.wav",
+   "pack": "Kenney Interface Sounds",
+   "bytes": 26062
+  },
+  {
+   "file": "assets/audio/music/track1.ogg",
+   "pack": "OGA 5 Action Chiptunes by Juhani Junkala (CC0)",
+   "bytes": 653316
+  },
+  {
+   "file": "assets/audio/music/track2.ogg",
+   "pack": "OGA 5 Action Chiptunes by Juhani Junkala (CC0)",
+   "bytes": 1146762
+  },
+  {
+   "file": "assets/audio/music/track3.ogg",
+   "pack": "OGA 5 Action Chiptunes by Juhani Junkala (CC0)",
+   "bytes": 1088456
+  },
+  {
+   "file": "assets/audio/music/track4.ogg",
+   "pack": "OGA 5 Action Chiptunes by Juhani Junkala (CC0)",
+   "bytes": 1208740
+  },
+  {
+   "file": "assets/audio/music/track5.ogg",
+   "pack": "OGA 5 Action Chiptunes by Juhani Junkala (CC0)",
+   "bytes": 180466
+  }
+ ],
+ "missing": []
+}
