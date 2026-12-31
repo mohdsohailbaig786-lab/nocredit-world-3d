@@ -4,6 +4,9 @@ import * as THREE from 'three';
 import { loadAll, fitted, placeMany, surfaceMat, brickMat, loadTex } from './assets.js';
 import { pool, flame, flameUpdate, Effects, poolUpdate } from './vfx.js';
 import { Car, Walker } from './player.js';
+import { Reflector } from 'three/addons/objects/Reflector.js';
+import { characterGltf } from './characters.js';
+import { gfx } from './fx.js';
 
 const M = 'assets/models/';
 const ART = 'assets/art/';
@@ -106,19 +109,34 @@ function addActor(ctx, gltf, opt, x, z, o = {}) {
 // --- Hub plaza and VFX park -------------------------------------------------
 export async function buildHub() {
   const ctx = ctxFor(DISTRICTS[0], new THREE.Group()); const g = ctx.group;
-  const keys = ['lamp', 'oak', 'pine', 'stone', 'campfire', 'bush', 'grass', 'flower', 'mush', 'cactus', 'pot', 'pickup', 'kart', 'rogue'];
+  const keys = ['lamp', 'oak', 'pine', 'stone', 'campfire', 'bush', 'grass', 'flower', 'mush', 'cactus', 'pot', 'pickup', 'kart'];
   const path = { lamp: N_('ph/street_lamp_01/street_lamp_01_1k.gltf'), oak: N_('nature/tree_oak.glb'), pine: N_('nature/tree_pineTallA.glb'),
     stone: N_('nature/stone_largeA.glb'), campfire: N_('nature/campfire_logs.glb'), bush: N_('nature/plant_bushLarge.glb'),
     grass: N_('nature/grass_large.glb'), flower: N_('nature/flower_redA.glb'), mush: N_('nature/mushroom_red.glb'),
     cactus: N_('vuena/ap_plant_cactus.glb'), pot: N_('ph/potted_plant_02/potted_plant_02_1k.gltf'),
-    pickup: N_('mint/single-cab-pickup-truck.glb'), kart: N_('cars/kart-oobi.glb'), rogue: N_('kaykit/Rogue.glb') };
+    pickup: N_('mint/single-cab-pickup-truck.glb'), kart: N_('cars/kart-oobi.glb') };
   const got = await loadAll(keys.map(k => path[k]));
   const A = {}; keys.forEach((k, i) => A[k] = got[i]);
 
-  plane(g, 0, 0, 120, 120, surfaceMat('marble', [24, 24], 0xf2efe8, 0.6), 0.02);
+  // marble plaza with a round hole for the pool, so the basin water is actually visible
+  {
+    const sh = new THREE.Shape(); sh.moveTo(-60, -60); sh.lineTo(60, -60); sh.lineTo(60, 60); sh.lineTo(-60, 60); sh.lineTo(-60, -60);
+    sh.holes.push(new THREE.Path().absarc(8, 6, 7.2, 0, Math.PI * 2, true));
+    const geo = new THREE.ShapeGeometry(sh, 48);
+    const uv = geo.attributes.position; const uvs = new Float32Array(uv.count * 2);
+    for (let i = 0; i < uv.count; i++) { uvs[i * 2] = (uv.getX(i) + 60) / 120; uvs[i * 2 + 1] = (uv.getY(i) + 60) / 120; }
+    geo.setAttribute('uv', new THREE.BufferAttribute(uvs, 2));
+    const plaza = new THREE.Mesh(geo, surfaceMat('marble', [24, 24], 0xf2efe8, 0.6));
+    plaza.rotation.x = -Math.PI / 2; plaza.position.y = 0.02; plaza.receiveShadow = true; g.add(plaza);
+  }
   const p = pool(g, 8, -6, 7);
   ctx.colliders.push({ type: 'circle', x: 8, z: -6, r: 7.6 });
   ctx.updaters.push((t) => poolUpdate(p, t));
+  // planar reflection on the pool (Medium and High only; Low keeps the plain water)
+  const poolWater = p.group.children[0];
+  const mirror = new Reflector(new THREE.CircleGeometry(6.9, 40), { clipBias: 0.003, textureWidth: 512, textureHeight: 512, color: 0x7fb4c8 });
+  mirror.rotation.x = -Math.PI / 2; mirror.position.set(8, 0.008, -6); g.add(mirror);
+  ctx.updaters.push(() => { const on = gfx.quality !== 'low'; mirror.visible = on; poolWater.visible = !on; });
   const rim = [];
   for (let i = 0; i < 16; i++) { const a = i / 16 * Math.PI * 2; rim.push({ x: 8 + Math.cos(a) * 7.6, z: -6 + Math.sin(a) * 7.6, yaw: a, collide: 'circle', r: 0.6 }); }
   placeMany(fitted(A.stone, { len: 1.6 }), rim, g, ctx.colliders);
@@ -157,7 +175,8 @@ export async function buildHub() {
 
   addCar(ctx, A.pickup, 'Pickup truck', -8, 8, 0.6, 4.8);
   addCar(ctx, A.kart, 'Go-kart', 14, 10, -0.9, 2.8);
-  addActor(ctx, A.rogue, { height: 1.85 }, 26, 0, { radius: 26, speed: 1.0, idle: ['Idle'], walk: ['Walking_A'] });
+  const npc = await characterGltf('adventurer');
+  addActor(ctx, npc, { height: npc.height }, 26, 0, { radius: 26, speed: 1.0, idle: ['idle'], walk: ['walk'] });
   return { group: g, ctx };
 }
 
@@ -209,10 +228,9 @@ export async function buildForest() {
   const ctx = ctxFor(DISTRICTS[2], new THREE.Group()); const g = ctx.group;
   const nat = ['tree_oak', 'tree_pineTallA', 'tree_pineDefaultB', 'tree_fat', 'tree_tall', 'tree_small', 'rock_largeA', 'rock_tallA', 'stone_largeA', 'plant_bushLarge', 'grass_large', 'flower_redA', 'flower_yellowA', 'mushroom_red', 'log_large', 'stump_old', 'campfire_logs', 'path_stone'];
   const ph = ['boulder_01/boulder_01_1k', 'dead_tree_trunk_02/dead_tree_trunk_02_1k', 'fern_02/fern_02_1k', 'shrub_sorrel_01/shrub_sorrel_01_1k', 'grass_medium_01/grass_medium_01_1k', 'rock_moss_set_01/rock_moss_set_01_1k', 'Barrel_01/Barrel_01_1k'];
-  const got = await loadAll([...nat.map(n => N_('nature/' + n + '.glb')), ...ph.map(p => N_('ph/' + p + '.gltf')), N_('kaykit/Rogue.glb')]);
+  const got = await loadAll([...nat.map(n => N_('nature/' + n + '.glb')), ...ph.map(p => N_('ph/' + p + '.gltf'))]);
   const A = {}; nat.forEach((k, i) => A[k] = got[i]);
   const [boulder, dead, fern, sorrel, grassM, rockMoss, barrel] = got.slice(nat.length, nat.length + 7);
-  const rogue = got[got.length - 1];
   plane(g, -95, 0, 140, 140, surfaceMat('forest', [30, 30], 0xffffff, 1), 0.02);
   plane(g, -120, 25, 24, 24, surfaceMat('forest', [6, 6], 0x7a5a3a, 1), 0.03); // mud patch
   const rg = rng(23);
@@ -255,7 +273,8 @@ export async function buildForest() {
   ctx.fx = fx;
   ctx.updaters.push((t, dt, cam) => { fx.update(dt, cam); flameUpdate(fl2, t); });
   ctx.interact.push({ x: cx, z: cz, r: 5, text: 'Campfire: smoke rises from the logs' });
-  addActor(ctx, rogue, { height: 1.85 }, -95, 0, { radius: 18, speed: 0.9, idle: ['Idle'], walk: ['Walking_A'] });
+  const npc = await characterGltf('skater-girl');
+  addActor(ctx, npc, { height: npc.height }, -95, 0, { radius: 18, speed: 0.9, idle: ['idle'], walk: ['walk'] });
   return { group: g, ctx };
 }
 
@@ -411,8 +430,9 @@ export async function buildApartment() {
 // --- Sci-fi robot zone ----------------------------------------------------------
 export async function buildScifi() {
   const ctx = ctxFor(DISTRICTS[6], new THREE.Group()); const g = ctx.group;
-  const [robot, alien, female, rogue, radar, bill] = await loadAll([N_('chars/character-robot.glb'), N_('chars/character-alien.glb'), N_('chars/character-female-a.glb'),
-    N_('kaykit/Rogue.glb'), N_('racing/radarEquipment.gltf'), N_('racing/billboard.gltf')]);
+  const [robot, alien, female, radar, bill] = await loadAll([N_('chars/character-robot.glb'), N_('chars/character-alien.glb'), N_('chars/character-female-a.glb'),
+    N_('racing/radarEquipment.gltf'), N_('racing/billboard.gltf')]);
+  const rogue = await characterGltf('young-man');
   const C = [-20, -190];
   plane(g, C[0], C[1], 90, 90, brickMat([12, 12], 0x4a5878), 0.02);
   const neonMats = [0x31f0ff, 0xff3fd0].map(c => new THREE.MeshStandardMaterial({ color: 0x101820, emissive: c, emissiveIntensity: 2.2, roughness: 0.4, toneMapped: false }));
@@ -427,7 +447,7 @@ export async function buildScifi() {
   addActor(ctx, robot, { height: 1.85 }, C[0], C[1] + 6, { spin: true, idle: ['idle'], walk: ['walk'] });
   addActor(ctx, alien, { height: 1.6 }, C[0] - 5, C[1] - 3, { spin: true, yaw: 1, idle: ['idle'], walk: ['walk'] });
   addActor(ctx, female, { height: 1.7 }, C[0] + 5, C[1] - 3, { spin: true, yaw: -1, idle: ['idle'], walk: ['walk'] });
-  addActor(ctx, rogue, { height: 1.85 }, C[0] + 4, C[1], { spin: true, idle: ['Cheer', 'Idle'] });
+  addActor(ctx, rogue, { height: rogue.height }, C[0] + 4, C[1], { spin: true, idle: ['idle'], walk: ['walk'] });
   return { group: g, ctx };
 }
 

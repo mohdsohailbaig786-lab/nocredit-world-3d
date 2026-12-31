@@ -18,7 +18,7 @@
 | Kenney Mini Characters 2.0 | CC0 | https://kenney.nl (assets/licenses/kenney-mini-characters-2.txt) |
 | Kenney Smoke Particles | CC0 | https://kenney.nl (assets/licenses/kenney-smoke-particles.txt) |
 | Kenney Interface Sounds 1.0 | CC0 | https://kenney.nl (assets/licenses/kenney-interface-sounds.txt) |
-| KayKit Adventurers 1.0 | CC0 | https://kaylousberg.com (assets/licenses/kaykit-adventures.txt) |
+| Kenney Animated Characters 1.2 (4 bodies, 4 skins, 4 animation files) | CC0 | https://kenney.nl (assets/licenses/kenney-animated-characters.txt) |
 | Mint Models (vehicle models) | CC0 | https://mint.gg item pages, checked 2026-12-30 (assets/licenses/mint-models.txt) |
 | Vuena Apartment Props | CC0 1.0 | https://github.com/Vuena/free-apartment-props-cc0 (assets/licenses/vuena-apartment-props.txt) |
 | Poly Haven (models, textures, HDR skies) | CC0 1.0 | https://polyhaven.com (licence page https://polyhaven.com/license) |
@@ -39,4 +39,5 @@
 
 - Where an asset was checked on its page, the check date is in assets/licenses/ or in the source notes of the asset repos (checked 2026-12-30).
 - The CC0 legal text is at https://creativecommons.org/publicdomain/zero/1.0/legalcode.
+- KayKit Adventurers 1.0 (CC0, https://kaylousberg.com) was used before and is no longer in the project; its licence note is kept in assets/licenses/kaykit-adventures.txt.
 - Asset files are not changed in meaning. Textures were converted to web formats and some were resized or renamed. Models were kept as glTF or GLB.

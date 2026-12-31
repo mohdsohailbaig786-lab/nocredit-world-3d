@@ -8,6 +8,13 @@ import { audio, unlock, setMuted, setVolume, setRain, setAmbience, step, listen,
 import { input, Walker, Car, Cam } from './player.js';
 import { Rain } from './vfx.js';
 import { DISTRICTS, BUILDERS, surfaceOf, CAR_YAW } from './districts.js';
+import { CHARACTERS, DEFAULT_CHARACTER, characterGltf, characterInfo } from './characters.js';
+import { Motes, gfx } from './fx.js';
+import { makeGrade, applyGrade, setGrainTime } from './grade.js';
+import { auditAll } from './audit.js';
+
+// fog density per district (day value; night is denser)
+const FOG = { hub: 0.0035, city: 0.0042, forest: 0.0075, race: 0.0025, gallery: 0.0038, apartment: 0.0055, scifi: 0.0065 };
 
 const $ = (id) => document.getElementById(id);
 const PLAYER_YAW = 0; // model forward offset for the character, checked in browser
@@ -19,6 +26,8 @@ const QUALITY = {
 };
 const QORDER = ['low', 'medium', 'high'];
 let qual = isTouch ? 'low' : 'high';
+try { const saved = localStorage.getItem('nc-quality'); if (saved && QUALITY[saved]) qual = saved; } catch (e) { /* private mode */ }
+let lastDistrictId = null;
 let autoDone = false;
 
 function showError(msg) { const t = $('loadText'); if (t) t.textContent = msg; console.error(msg); }
@@ -32,7 +41,7 @@ renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.0;
 renderer.shadowMap.enabled = true;
-renderer.shadowMap.type = THREE.PCFShadowMap;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 const scene = new THREE.Scene();
 scene.fog = new THREE.FogExp2(0xbcd0e0, 0.0045);
 const camera = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 900);
@@ -49,6 +58,10 @@ composer.addPass(new RenderPass(scene, camera));
 const bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), 0.12, 0.4, 1.1);
 composer.addPass(bloom);
 composer.addPass(new OutputPass());
+const grade = makeGrade();
+composer.addPass(grade);
+applyGrade(grade, 'hub', false);
+const motes = new Motes(scene);
 
 const pmrem = new THREE.PMREMGenerator(renderer);
 const env = { day: null, night: null };
@@ -59,11 +72,11 @@ function applyTime() {
   scene.environment = e.env;
   scene.background = e.bg;
   scene.fog.color.set(night ? 0x0b1020 : 0xbcd0e0);
-  scene.fog.density = night ? 0.009 : 0.0045;
   sun.intensity = night ? 0.25 : 2.4;
   sun.color.set(night ? 0x9fb6ff : 0xfff4e0);
   hemi.intensity = night ? 0.15 : 0.35;
   renderer.toneMappingExposure = night ? 0.9 : 1.0;
+  if (lastDistrictId) applyGrade(grade, lastDistrictId, night);
   $('btnTime').textContent = night ? 'Night' : 'Day';
 }
 
@@ -164,7 +177,7 @@ let musicOn = true;
 on('btnMusic', () => { musicOn = !musicOn; setMuted(!musicOn); $('btnMusic').textContent = musicOn ? 'Music' : 'Music off'; });
 on('btnRain', () => { rainOn = !rainOn; setRain(rainOn); $('btnRain').textContent = rainOn ? 'Rain on' : 'Rain'; });
 on('btnTime', () => { night = !night; applyTime(); });
-on('btnQuality', () => { qual = QORDER[(QORDER.indexOf(qual) + 1) % 3]; applyQuality(); toast(`Quality: ${QUALITY[qual].label}`); });
+on('btnQuality', () => { qual = QORDER[(QORDER.indexOf(qual) + 1) % 3]; applyQuality(); try { localStorage.setItem('nc-quality', qual); } catch (e) { /* ignore */ } toast(`Quality: ${QUALITY[qual].label}`); });
 on('btnHelp', () => togglePanel('help'));
 on('btnCredits', () => togglePanel('credits'));
 document.querySelectorAll('.panel .close').forEach(b => b.addEventListener('click', () => { const p = b.closest('.panel'); if (p) p.hidden = true; }));
@@ -181,6 +194,7 @@ function applyQuality() {
   sun.shadow.mapSize.set(q.shadow, q.shadow);
   if (sun.shadow.map) { sun.shadow.map.dispose(); sun.shadow.map = null; }
   $('btnQuality').textContent = `Quality: ${q.label}`;
+  gfx.quality = qual; motes.setQuality(qual);
 }
 
 function resize() {
@@ -239,7 +253,7 @@ function drawMinimap() {
 // ---- main loop ---------------------------------------------------------------------
 const clock = new THREE.Clock();
 let fpsFrames = 0, fpsT0 = performance.now(), fpsShown = 0, probeT = 0, probeFrames = 0, started = false;
-let lastDistrictId = null, lastMinimap = 0, lastStepDist = 0;
+let lastMinimap = 0, lastStepDist = 0;
 const tmpV = new THREE.Vector3();
 
 function updateDistricts() {
@@ -345,8 +359,14 @@ function frame() {
     // district name, toast and ambience when the player moves between districts
     const near = nearestDistrict(player.focus.x, player.focus.z);
     const id = near ? near.D.id : null;
+    // fog eases toward the district value, night is denser
+    const fogTarget = (FOG[id] || 0.004) * (night ? 1.8 : 1);
+    scene.fog.density += (fogTarget - scene.fog.density) * Math.min(1, dt * 2);
+    motes.setScene(id, night);
+    motes.update(t, player.focus);
     if (id !== lastDistrictId && near) {
       lastDistrictId = id;
+      applyGrade(grade, id, night);
       const nm = $('districtName'); if (nm) nm.textContent = near.D.name;
       toast(`Entering ${near.D.name}`);
       setAmbience(near.D.amb);
@@ -360,11 +380,55 @@ function frame() {
 }
 
 function renderFrame() {
-  if (QUALITY[qual].bloom) { bloom.enabled = true; composer.render(); }
-  else { bloom.enabled = false; renderer.render(scene, camera); }
+  if (qual === 'low') { renderer.render(scene, camera); return; }
+  // Medium and High: HDR render, bloom only on High, then colour grading
+  bloom.enabled = QUALITY[qual].bloom;
+  setGrainTime(grade, clock.elapsedTime);
+  composer.render();
 }
 
-// ---- boot ----------------------------------------------------------------------------
+// ---- character picker ----------------------------------------------------------------
+let charId = DEFAULT_CHARACTER;
+try { const saved = localStorage.getItem('nc-char'); if (saved && CHARACTERS.some(c => c.id === saved)) charId = saved; } catch (e) { /* private mode */ }
+let charBusy = false;
+async function setCharacter(id) {
+  if (charBusy) return;
+  charBusy = true;
+  try {
+    const g = await characterGltf(id);
+    const body = fitted(g, { height: g.height }); body.rotation.y = PLAYER_YAW;
+    body.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+    const wrap = player.wrap, old = player.walker;
+    while (wrap.children.length) wrap.remove(wrap.children[0]);
+    wrap.add(body);
+    const w = new Walker(wrap);
+    w.setClips(g.animations || []);
+    if (old) { w.pos.copy(old.pos); w.heading = old.heading; old.mixer.stopAllAction(); }
+    else { w.heading = Math.PI; wrap.rotation.y = Math.PI; } // face away from the camera (the camera starts on the +z side)
+    w.play(w.pick(['idle']), 0.1);
+    player.walker = w;
+    charId = id;
+    try { localStorage.setItem('nc-char', id); } catch (e) { /* ignore */ }
+    markCharButtons();
+    if (started) toast(`Character: ${characterInfo(id).label}`);
+  } catch (err) { console.error(err); toast('That character could not load. Try another one.'); }
+  finally { charBusy = false; }
+}
+function buildCharList() {
+  const cl = $('charList'); if (!cl) return;
+  cl.innerHTML = '';
+  for (const c of CHARACTERS) {
+    const b = document.createElement('button');
+    b.dataset.id = c.id; b.textContent = c.label;
+    b.addEventListener('click', () => { setCharacter(c.id); });
+    cl.appendChild(b);
+  }
+  markCharButtons();
+}
+function markCharButtons() { document.querySelectorAll('#charList button').forEach(b => b.classList.toggle('on', b.dataset.id === charId)); }
+on('btnChar', () => togglePanel('chars'));
+
+// ---- boot------------------------------------------------------------------------
 async function boot() {
   resize();
   applyQuality();
@@ -377,13 +441,10 @@ async function boot() {
   // ground under the whole world
   const ground = new THREE.Mesh(new THREE.PlaneGeometry(800, 800), surfaceMat('forest', [100, 100], 0xffffff, 1));
   ground.rotation.x = -Math.PI / 2; ground.position.y = -0.05; ground.receiveShadow = true; scene.add(ground);
-  // the character
-  const [charGltf] = await loadAll(['assets/models/chars/character-male-a.glb']);
-  const wrap = new THREE.Group(); const body = fitted(charGltf, { height: 1.75 }); body.rotation.y = PLAYER_YAW;
-  body.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
-  wrap.add(body); scene.add(wrap);
-  const w = new Walker(wrap); w.setClips(charGltf.animations || []); w.play(w.pick(['idle', 'Idle']), 0.1);
-  player.walker = w;
+  // the character: the saved choice, or the default young skater
+  player.wrap = new THREE.Group(); scene.add(player.wrap);
+  await setCharacter(charId);
+  buildCharList();
   // hub first, then the loading screen waits for a tap
   await loadDistrict(DISTRICTS[0]);
   const lt = $('loadText'); if (lt) lt.textContent = 'Ready. Tap to start.';
@@ -415,5 +476,10 @@ window.__world = {
   enterNearestCar() { input.actQ = true; },
   get quality() { return qual; },
   get audioReady() { return audio.ready; },
+  setQuality(q) { if (QUALITY[q]) { qual = q; applyQuality(); } },
+  setCharacter(id) { return setCharacter(id); },
+  get character() { return charId; },
+  audit(fix = false) { return auditAll(world, fix); },
+  get fog() { return scene.fog.density; },
 };
 boot().catch((err) => { console.error(err); showError('Could not load the world. Please reload the page.'); });

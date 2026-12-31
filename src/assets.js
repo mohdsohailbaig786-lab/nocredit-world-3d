@@ -29,9 +29,33 @@ function recolorFlat(gltf) {
   });
 }
 
+// Physical materials (clearcoat, transmission, sheen) fail to compile on some GPUs and in software rendering
+// (the Poly Haven lanterns and chandelier). Swap them for the standard material with the same maps. Glass
+// (transmission) keeps a see-through look by using a low opacity.
+function toStandard(gltf) {
+  const swap = (m) => {
+    if (!m || !m.isMeshPhysicalMaterial) return m;
+    const s = new THREE.MeshStandardMaterial({
+      name: m.name, color: m.color, roughness: m.roughness, metalness: m.metalness,
+      emissive: m.emissive, emissiveIntensity: m.emissiveIntensity, map: m.map, normalMap: m.normalMap,
+      normalScale: m.normalScale, roughnessMap: m.roughnessMap, metalnessMap: m.metalnessMap,
+      emissiveMap: m.emissiveMap, aoMap: m.aoMap, aoMapIntensity: m.aoMapIntensity, alphaMap: m.alphaMap,
+      alphaTest: m.alphaTest, side: m.side, transparent: m.transparent, opacity: m.opacity,
+      envMapIntensity: m.envMapIntensity,
+    });
+    if (m.transmission > 0) { s.transparent = true; s.opacity = Math.min(s.opacity, 0.4); s.depthWrite = false; }
+    s.userData = m.userData;
+    return s;
+  };
+  gltf.scene.traverse((o) => {
+    if (!o.isMesh) return;
+    o.material = Array.isArray(o.material) ? o.material.map(swap) : swap(o.material);
+  });
+}
+
 export function loadGLTF(url) {
   if (!gltfCache.has(url)) {
-    gltfCache.set(url, new Promise((res, rej) => gltfLoader.load(url, (g) => { recolorFlat(g); res(g); }, undefined, rej)));
+    gltfCache.set(url, new Promise((res, rej) => gltfLoader.load(url, (g) => { recolorFlat(g); toStandard(g); res(g); }, undefined, rej)));
   }
   return gltfCache.get(url);
 }

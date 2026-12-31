@@ -29,3 +29,14 @@ button.big{font-size:20px;padding:14px 28px;margin-top:18px;background:#2c6e49}
 .panel .close{margin-top:12px}
 #creditList{font-size:13px;line-height:1.5}
 #creditList div{border-bottom:1px solid #223;padding:4px 0}
+
+#charList button{display:block;width:100%;margin:6px 0;padding:10px 12px;text-align:left;background:rgba(30,44,60,.9);color:#fff;border:1px solid #3d516b;border-radius:8px;cursor:pointer;font-size:15px}
+#charList button.on{border-color:#ffd34d;background:rgba(70,60,20,.9)}
+/* phones: keep the district name, FPS line and the button row from covering each other */
+@media (max-width:640px){
+  #districtName{top:10px;left:10px;font-size:16px;max-width:90vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #fpsBox{top:32px;left:10px;font-size:11px}
+  #topBtns{top:50px;left:8px;right:8px;max-width:none;justify-content:flex-start}
+  #topBtns button{padding:5px 8px;font-size:12px}
+  #volBox{top:118px;right:8px}
+}

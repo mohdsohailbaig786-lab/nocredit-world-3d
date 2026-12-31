@@ -125,12 +125,12 @@ export function pool(scene, x, z, r) {
   const g = new THREE.Group();
   const water = new THREE.Mesh(new THREE.CircleGeometry(r, 48),
     new THREE.MeshStandardMaterial({ color: 0x2a86a8, roughness: 0.06, metalness: 0, transparent: true, opacity: 0.8 }));
-  water.rotation.x = -Math.PI / 2; water.position.y = -0.25;
+  water.rotation.x = -Math.PI / 2; water.position.y = 0.008;
   const cmap = loadTex(V + 'caustics.png', true);
   cmap.wrapS = cmap.wrapT = THREE.RepeatWrapping;
   const caus = new THREE.Mesh(new THREE.CircleGeometry(r, 48),
     new THREE.MeshBasicMaterial({ map: cmap, transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false }));
-  caus.rotation.x = -Math.PI / 2; caus.position.y = -0.2;
+  caus.rotation.x = -Math.PI / 2; caus.position.y = 0.012;
   g.add(water, caus);
   g.position.set(x, 0, z);
   scene.add(g);

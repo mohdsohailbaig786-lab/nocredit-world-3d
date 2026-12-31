@@ -12,6 +12,14 @@ The source collections are the CC0 repos under mohdsohailbaig786-lab (nocredit-g
 - Duplicates of something already used. Where two items did the same job, the one that fit the district better was kept.
 - Licence rule. Only CC0 or public-domain material from these repos was considered. Nothing from outside the repos was added, and no photos or video were used.
 
+## Characters (this round)
+
+- Photorealistic humans. None are available under CC0 in the repos, and no new download from outside the repos was made. The young characters in the world are the stylized Kenney Animated Characters 1.2 (CC0), not photos or scans.
+- MakeHuman and other character generators were not used, because they are outside the CC0 repos.
+- Quaternius character packs were not downloaded, because they were not in the repos and the rule is CC0 from the repos only.
+- KayKit Adventurers (Rogue.glb) was used before for an NPC. The NPCs now use the Kenney characters, so the model was removed from the project. Its licence note stays in assets/licenses/ because the pack was used before.
+- The Kenney Mini Characters are still used, but only for the robot, alien and female figures in the sci-fi zone.
+
 ## Source repos (what they hold, and what the build took)
 
 - nocredit-assets-work (repo 1): 429 items. 305 texture sets (Poly Haven 103, ambientCG 202), 46 HDRIs, 78 glTF models (Poly Haven). The build takes a small part of this: the Poly Haven models, textures and day/night HDRIs listed in USED.md, plus Bricks030 from ambientCG. The rest is not used.
